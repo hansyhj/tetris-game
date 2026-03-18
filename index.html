@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>俄罗斯方块</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="game-wrap">
+      <section class="panel left">
+        <h1>俄罗斯方块</h1>
+        <p class="hint">操作：← → 移动，↑ 旋转，↓ 加速，空格瞬间下落，P 暂停</p>
+        <button id="startBtn" type="button">开始 / 重新开始</button>
+      </section>
+
+      <section class="board-area">
+        <canvas id="board" width="300" height="600" aria-label="俄罗斯方块游戏区域"></canvas>
+      </section>
+
+      <section class="panel right">
+        <div class="stat">
+          <span>分数</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <span>等级</span>
+          <strong id="level">1</strong>
+        </div>
+        <div class="stat">
+          <span>消行</span>
+          <strong id="lines">0</strong>
+        </div>
+        <div class="next-wrap">
+          <span>下一个</span>
+          <canvas id="next" width="120" height="120"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
